@@ -15,9 +15,9 @@ Strona WWW (po włączeniu GitHub Pages): https://jakubsitekai.github.io/vistula
 
 ## Oddawanie czterech zadań CV na Platonie
 
-Studenci umieszczają rozwiązania w jednym publicznym repozytorium GitHub (osobne katalogi `zad1`–`zad4`) i do każdego z czterech zadań w Platonie wklejają **link do repozytorium**. GitHub Pages i PR nie są wymagane. Na [stronie kursu](index.html#zadania) dostępne są przyciski kopiujące cztery gotowe opisy zadań do Platona.
+Studenci umieszczają cztery rozwiązania w **czterech oddzielnych publicznych repozytoriach GitHub** (np. `cv-html`, `cv-css`, `cv-js`, `cv-json`). W Platonie, w każdym z czterech zadań, należy wkleić link do odpowiedniego repozytorium. GitHub Pages i PR nie są wymagane. Na [stronie kursu](index.html#zadania) są instrukcje i przykładowe fragmenty kodu.
 
-Oddanie kompletnego rozwiązania przed laboratorium pozwala na nieobecność na odpowiednich zajęciach; zadanie podlega późniejszej weryfikacji.
+Terminy na Platonie: zadanie 1 — 29.11.2026; zadanie 2 — 13.12.2026; zadanie 3 — 20.12.2026; zadanie 4 — 24.01.2027 (godz. 23:59). Laboratoria są realizowane w ramach samodzielnej pracy asynchronicznej bez obowiązkowego logowania do Teams. Wykład jest dobrowolny i rekomendowany dla pytań i konsultacji.
 
 ## Dodatkowe zgłoszenia przez Pull Request
 **Coursera na 4,0:** student może oddać samo potwierdzenie ukończenia kursu, bez CV: certyfikat lub screenshoty w swoim repozytorium GitHub i link do tych plików w PR.
@@ -32,7 +32,7 @@ Dla dodatkowych zgłoszeń studenci korzystają z **własnego** repozytorium. Mo
 W repozytorium wybierz **Settings → Pages → Build and deployment → Deploy from a branch → main / (root)**. Strona jest czystym HTML/CSS i nie wymaga kompilacji.
 
 ## Wymagania
-- **3,0:** CV w HTML, CSS, JS i DOM/fetch/JSON; osobny link do repozytorium w czterech zadaniach na Platonie, bez wymaganego GitHub Pages i bez obrony. Po potwierdzeniu przyjęcia kompletu zaliczone są wykład i laboratorium; dalsza obecność nie jest wymagana, chyba że prowadzący wyjątkowo wezwie na konkretne zajęcia.
+- **3,0:** cztery zadania CV w czterech oddzielnych publicznych repozytoriach GitHub, linki oddane do Platona. Bez GitHub Pages i bez obrony. Po zaakceptowaniu wszystkich prac ocenę 3,0 z wykładu i laboratorium można wpisać do USOS przed końcem semestru; kolejne laboratoria nie są obowiązkowe.
 - **4,0:** ukończenie zaakceptowanego kursu Coursera i potwierdzenie (certyfikat lub screenshoty) na GitHubie = 4,0 **bez egzaminu, obrony i obowiązku CV**. Alternatywnie: CV 1–4 + rozszerzony projekt i obrona albo CV 1–4 + materiały W1–W4 i egzamin.
 - **5,0:** CV 1–4, zaliczenie jednej ścieżki na 4,0 oraz aplikacja Biblioteka (REST, CRUD, Supabase) z pełną obroną.
 

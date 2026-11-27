@@ -1,104 +1,104 @@
 # Zadania, rubryki i przykładowa struktura plików
 
 ## Zasady wspólne
-- Ścieżki z CV (3,0, 4,0 B/C i 5,0) wymagają repozytorium z osobnymi katalogami zad1–zad4. **Na 4,0 z Coursery zadania CV nie są obowiązkowe.**
+- Ścieżki CV (3,0, 4,0 B/C i 5,0): cztery osobne, publiczne repozytoria GitHub, po jednym do każdego zadania. Każde zawiera odpowiedni `index.html` w katalogu głównym. Na 4,0 z Coursery CV nie jest obowiązkowe.
 - Można używać fikcyjnych danych do CV; prawdziwe dane osobowe nie są potrzebne.
-- Każda kolejna wersja rozwija poprzednią. W zadaniach 1–4 wymagany jest **link do repozytorium GitHub w odpowiednim zadaniu na Platonie**. Publikacja na GitHub Pages jest dodatkową możliwością, nie warunkiem zaliczenia.
-- Każde z czterech zadań CV oddaj osobno na Platonie, wklejając link do publicznego repozytorium GitHub. Nie wymaga się osobnego PR dla tych zadań. W zgłoszeniach dodatkowych (np. Coursera na 4,0) można nadal użyć PR do przekazania linku do certyfikatu lub screenshotów. Rekomendowany login: `vistula-team-project-123456`; nazwisko nie jest konieczne.
+- Każde nowe zadanie rozwija poprzednią wersję CV, ale ma własne repozytorium (np. `cv-html`, `cv-css`, `cv-js`, `cv-json`). GitHub Pages jest opcjonalne.
+- W każdym z czterech zadań na Platonie podaj link do odpowiedniego publicznego repozytorium; nie potrzeba PR ani GitHub Pages. Potwierdzenia Coursera można zgłaszać także przez PR.
 - Na 3,0 nie ma obrony. **Na 4,0 A (Coursera) nie ma dodatkowego egzaminu ani obrony** — wystarcza zatwierdzenie ukończenia kursu na podstawie potwierdzenia w GitHubie. Obrona dotyczy wariantów 4,0 B/C i oceny 5,0.
-- Każde zadanie można oddać przed laboratorium, którego dotyczy. Wcześniejsze przesłanie kompletnego rozwiązania na Platonie pozwala na nieobecność na tym laboratorium; w razie braków prowadzący może wymagać poprawki. Po zaakceptowaniu wszystkich czterech zadań uzyskuje się zaliczenie na 3,0. Po potwierdzeniu zaliczenia kompletu zadań na 3,0 wykład i laboratorium są zaliczone; obecność na dalszych spotkaniach nie jest wymagana, z wyjątkiem wezwania przez prowadzącego na konkretne zajęcia z wyprzedzeniem. Sama obecność nie zastępuje dodatkowych wymagań na wyższe oceny.
+- Zadania CV 1–4 można wykonać asynchronicznie do terminów w Platonie: 29.11, 13.12, 20.12.2026 i 24.01.2027 (niedziela, 23:59). Nie wymaga się logowania na spotkania laboratoryjne w Teams. Wykład jest dobrowolną okazją do pytań i wspólnego omówienia. Po zaakceptowaniu wszystkich czterech zadań ocena 3,0 z laboratorium i wykładu może zostać wpisana do USOS wcześniej.
 
 ## Zadanie 1 — CV w HTML5
 
-Zadanie 1 — CV w HTML5
+**Termin:** niedziela 29.11.2026, godz. 23:59
 
-Cel: wykonanie kolejnego etapu projektu CV w technologiach internetowych.
+**Repozytorium:** osobne publiczne repozytorium GitHub, np. `cv-html`.
 
-Wymagane pliki: zad1/index.html
+**Wymagania:**
+- Poprawny dokument HTML5 (index.html) z tytułem strony.
+- Nagłówek h1, krótki opis osoby, co najmniej trzy sekcje (np. wykształcenie, doświadczenie i umiejętności).
+- Lista punktowana lub numerowana, przynajmniej jeden link i znaczniki semantyczne (main, section, nagłówki).
+- Strona działa bez CSS i JavaScript.
 
-Wymagania:
-1. Utwórz poprawny dokument HTML5 zawierający podstawowe informacje o fikcyjnej lub rzeczywistej osobie.
-2. Dodaj nagłówek h1, krótki opis oraz co najmniej trzy sekcje: np. wykształcenie, doświadczenie i umiejętności.
-3. Wykorzystaj znaczniki semantyczne (np. main, section, header), nagłówki, listę ul/ol i co najmniej jeden link a.
-4. Zadanie 1 musi wyświetlać treść bez korzystania z CSS i JavaScript.
+**Jak wykonać:**
+1. Na GitHubie utwórz publiczne repozytorium, np. cv-html, i dodaj index.html w katalogu głównym.
+2. Zacznij od szkieletu dokumentu HTML5 i w elemencie main umieść h1, opis oraz osobne sekcje.
+3. Otwórz index.html w przeglądarce, sprawdź zawartość i działanie linków.
+4. W zadaniu 1 na Platonie wklej adres repozytorium.
 
-Sposób oddania:
-W odpowiednim zadaniu na platformie Platon wklej link do swojego publicznego repozytorium GitHub zawierającego rozwiązanie w katalogu zad1.
-Możesz używać jednego repozytorium do wszystkich czterech zadań, umieszczając rozwiązania w osobnych katalogach zad1, zad2, zad3 i zad4.
-Nie trzeba przesyłać kodu jako załącznika ani publikować strony przez GitHub Pages. Wymagany jest link do repozytorium.
+**Oddanie:** link do repozytorium GitHub w odpowiednim Zadaniu 1 na Platonie.
 
-
-**Informacja organizacyjna (nie kopiować do Platona):** Oddanie kompletnego rozwiązania przed terminem laboratorium L1 pozwala nie uczestniczyć w tym spotkaniu; rozwiązanie zostanie sprawdzone, a w przypadku braków może być konieczne uzupełnienie.
+**Organizacja:** zadanie można wykonać asynchronicznie do terminu. Nie wymaga się obecności na spotkaniu laboratoryjnym. Wykład jest dobrowolny; na nim najlepiej zadawać pytania.
 
 ## Zadanie 2 — Stylowanie CV — CSS i responsywność
 
-Zadanie 2 — Stylowanie CV — CSS i responsywność
+**Termin:** niedziela 13.12.2026, godz. 23:59
 
-Cel: wykonanie kolejnego etapu projektu CV w technologiach internetowych.
+**Repozytorium:** osobne publiczne repozytorium GitHub, np. `cv-css`.
 
-Wymagane pliki: zad2/index.html oraz zad2/style.css
+**Wymagania:**
+- Nowe repozytorium z rozwiniętym CV z zadania 1.
+- Osobny plik style.css dołączony do index.html.
+- Własne kolory, typografia, odstępy i układ z użyciem Flexbox albo CSS Grid.
+- Czytelny wygląd na telefonie i komputerze, bez poziomego przewijania.
 
-Wymagania:
-1. Rozwiń CV z zadania 1 w osobnym katalogu zad2.
-2. Dołącz zewnętrzny plik style.css i nadaj stronie czytelny wygląd (typografia, kolory, odstępy, sekcje).
-3. Zastosuj Flexbox albo CSS Grid do układu elementów.
-4. Zadbaj o responsywność — CV powinno być czytelne na telefonie i komputerze, bez poziomego przewijania.
-5. Zachowaj sensowny kontrast i semantyczną strukturę HTML.
+**Jak wykonać:**
+1. Utwórz osobne repozytorium cv-css i skopiuj do niego index.html z zadania 1.
+2. Dodaj style.css oraz odwołanie <link rel="stylesheet" href="./style.css"> w sekcji head dokumentu.
+3. Ustal szerokość treści, marginesy i układ sekcji; zastosuj Flexbox lub Grid przynajmniej w jednym miejscu.
+4. Zmniejsz szerokość okna przeglądarki, sprawdź responsywność i podaj link w Platonie.
 
-Sposób oddania:
-W odpowiednim zadaniu na platformie Platon wklej link do swojego publicznego repozytorium GitHub zawierającego rozwiązanie w katalogu zad2.
-Możesz używać jednego repozytorium do wszystkich czterech zadań, umieszczając rozwiązania w osobnych katalogach zad1, zad2, zad3 i zad4.
-Nie trzeba przesyłać kodu jako załącznika ani publikować strony przez GitHub Pages. Wymagany jest link do repozytorium.
+**Oddanie:** link do repozytorium GitHub w odpowiednim Zadaniu 2 na Platonie.
 
-
-**Informacja organizacyjna (nie kopiować do Platona):** Oddanie kompletnego rozwiązania przed terminem laboratorium L2 pozwala nie uczestniczyć w tym spotkaniu; rozwiązanie zostanie sprawdzone, a w przypadku braków może być konieczne uzupełnienie.
+**Organizacja:** zadanie można wykonać asynchronicznie do terminu. Nie wymaga się obecności na spotkaniu laboratoryjnym. Wykład jest dobrowolny; na nim najlepiej zadawać pytania.
 
 ## Zadanie 3 — Interaktywne CV — JavaScript
 
-Zadanie 3 — Interaktywne CV — JavaScript
+**Termin:** niedziela 20.12.2026, godz. 23:59
 
-Cel: wykonanie kolejnego etapu projektu CV w technologiach internetowych.
+**Repozytorium:** osobne publiczne repozytorium GitHub, np. `cv-js`.
 
-Wymagane pliki: zad3/index.html, zad3/style.css oraz zad3/script.js
+**Wymagania:**
+- Nowe repozytorium z plikami index.html, style.css i script.js.
+- Co najmniej dwie różne interakcje po stronie klienta (np. zmiana motywu, pokazywanie sekcji, filtrowanie umiejętności).
+- Obsługa zdarzeń przez addEventListener oraz modyfikowanie DOM.
+- Brak błędów w konsoli przeglądarki.
 
-Wymagania:
-1. Rozwiń poprzednią wersję CV w osobnym katalogu zad3.
-2. Dołącz plik script.js i przygotuj co najmniej dwie różne interakcje reagujące na działania użytkownika.
-3. Przykłady interakcji: przełączanie motywu, pokazywanie i ukrywanie sekcji, filtrowanie umiejętności, rozwijanie dodatkowych informacji.
-4. Obsługuj zdarzenia za pomocą addEventListener oraz modyfikuj DOM w JavaScript.
-5. Sprawdź, czy w konsoli przeglądarki nie pojawiają się błędy.
+**Jak wykonać:**
+1. Utwórz osobne repozytorium cv-js i skopiuj do niego pliki poprzedniego zadania.
+2. Dodaj w HTML przycisk i sekcję, której widoczność ma się zmieniać.
+3. Podepnij script.js za pomocą <script src="./script.js" defer></script> i obsłuż kliknięcie.
+4. Dodaj drugą interakcję, sprawdź obie i umieść link do repozytorium w Platonie.
 
-Sposób oddania:
-W odpowiednim zadaniu na platformie Platon wklej link do swojego publicznego repozytorium GitHub zawierającego rozwiązanie w katalogu zad3.
-Możesz używać jednego repozytorium do wszystkich czterech zadań, umieszczając rozwiązania w osobnych katalogach zad1, zad2, zad3 i zad4.
-Nie trzeba przesyłać kodu jako załącznika ani publikować strony przez GitHub Pages. Wymagany jest link do repozytorium.
+**Oddanie:** link do repozytorium GitHub w odpowiednim Zadaniu 3 na Platonie.
 
-
-**Informacja organizacyjna (nie kopiować do Platona):** Oddanie kompletnego rozwiązania przed terminem laboratorium L3 pozwala nie uczestniczyć w tym spotkaniu; rozwiązanie zostanie sprawdzone, a w przypadku braków może być konieczne uzupełnienie.
+**Organizacja:** zadanie można wykonać asynchronicznie do terminu. Nie wymaga się obecności na spotkaniu laboratoryjnym. Wykład jest dobrowolny; na nim najlepiej zadawać pytania.
 
 ## Zadanie 4 — Dynamiczne CV — JSON, fetch i DOM
 
-Zadanie 4 — Dynamiczne CV — JSON, fetch i DOM
+**Termin:** niedziela 24.01.2027, godz. 23:59
 
-Cel: wykonanie kolejnego etapu projektu CV w technologiach internetowych.
+**Repozytorium:** osobne publiczne repozytorium GitHub, np. `cv-json`.
 
-Wymagane pliki: zad4/index.html, zad4/style.css, zad4/script.js oraz zad4/cv.json
+**Wymagania:**
+- Nowe repozytorium z plikami index.html, style.css, script.js i cv.json.
+- Dane co najmniej trzech sekcji CV umieszczone w cv.json, a nie wpisane na stałe w HTML.
+- Pobranie danych przez fetch('./cv.json') i utworzenie elementów DOM na podstawie danych.
+- Zmiana zawartości JSON powoduje zmianę treści strony bez edytowania HTML.
+- Komunikat ładowania oraz obsługa błędu pobierania danych.
+- Sprawdzenie działania przez serwer HTTP (np. lokalny lub GitHub Pages), ponieważ file:// może blokować fetch.
 
-Wymagania:
-1. Rozwiń CV w osobnym katalogu zad4, zachowując czytelny wygląd.
-2. Umieść dane co najmniej trzech sekcji CV w pliku cv.json zamiast wpisywać je na stałe w HTML.
-3. W pliku script.js pobierz cv.json przez fetch('./cv.json') i na podstawie otrzymanych danych utwórz elementy DOM, np. przez createElement i textContent.
-4. Zmiana zawartości cv.json powinna zmieniać treść strony bez ręcznej edycji HTML.
-5. Pokaż użytkownikowi komunikat ładowania i komunikat o błędzie pobierania lub parsowania danych.
-6. Sprawdź działanie przez serwer HTTP (np. lokalny serwer developerski); samo otwarcie index.html jako file:// może blokować fetch.
+**Jak wykonać:**
+1. Utwórz osobne repozytorium cv-json, a pliki umieść w katalogu głównym.
+2. Zdefiniuj cv.json z tablicą sekcji zawierających tytuły i zawartość. Sprawdź poprawność JSON.
+3. W HTML dodaj kontener na dane i element na komunikat stanu.
+4. Użyj fetch, response.json(), createElement, textContent i append do zbudowania CV.
+5. Uruchom stronę przez lokalny serwer HTTP lub opcjonalnie GitHub Pages, a następnie przetestuj zmianę cv.json.
+6. Oddaj link do repozytorium w Platonie.
 
-Sposób oddania:
-W odpowiednim zadaniu na platformie Platon wklej link do swojego publicznego repozytorium GitHub zawierającego rozwiązanie w katalogu zad4.
-Możesz używać jednego repozytorium do wszystkich czterech zadań, umieszczając rozwiązania w osobnych katalogach zad1, zad2, zad3 i zad4.
-Nie trzeba przesyłać kodu jako załącznika ani publikować strony przez GitHub Pages. Wymagany jest link do repozytorium.
+**Oddanie:** link do repozytorium GitHub w odpowiednim Zadaniu 4 na Platonie.
 
-
-**Informacja organizacyjna (nie kopiować do Platona):** Oddanie kompletnego rozwiązania przed terminem laboratorium L4 pozwala nie uczestniczyć w tym spotkaniu; rozwiązanie zostanie sprawdzone, a w przypadku braków może być konieczne uzupełnienie.
+**Organizacja:** zadanie można wykonać asynchronicznie do terminu. Nie wymaga się obecności na spotkaniu laboratoryjnym. Wykład jest dobrowolny; na nim najlepiej zadawać pytania.
 
 ## Ścieżka na 4,0 A — kurs
 Ukończ zaakceptowany kurs Coursera z zakresu technologii webowych (rekomendowane: IBM HTML/CSS/JS, University of Michigan JavaScript/PHP, Spring dla znających Javę). **Samo ukończenie kursu daje ocenę 4,0, bez dodatkowego egzaminu, obrony i obowiązku wykonania CV 1–4.** Certyfikat lub screenshoty pokazujące ukończenie całego uzgodnionego zakresu wgraj do własnego repozytorium GitHub (np. folder `coursera/`) i podaj link w zgłoszeniu PR. Screenshot samego rozpoczęcia nauki czy pierwszego modułu nie jest wystarczający. Możesz zasłonić zbędne dane osobowe. Nie trzeba wykupywać certyfikatu. Inny kurs musi być zaakceptowany przez prowadzącego.
@@ -139,7 +139,7 @@ Na obronie: prezentacja, wyjaśnienie przepływu HTTP/REST i relacji SQL, popraw
 - (Pytanie dodatkowe, nieobowiązkowe) Czym jest RLS i jakie ryzyko niesie nieograniczony publiczny zapis?
 
 ## Co jest oceniane
-3,0: kompletność zadań CV 1–4, link do publicznego repozytorium GitHub w każdym zadaniu na Platonie i podstawowe kryteria funkcjonalne. GitHub Pages nie jest wymagane.
+3,0: kompletność czterech zadań CV, osobne publiczne repozytorium GitHub dla każdego zadania i oddanie linków w Platonie. GitHub Pages i obrona nie są wymagane.
 4,0 A: certyfikat albo screenshoty ukończenia zaakceptowanego kursu Coursera na własnym GitHubie; bez dodatkowego egzaminu i obrony.
 4,0 B: działające rozszerzenie oraz pełna indywidualna obrona z pytaniami i modyfikacjami.
 4,0 C: opanowanie dodatkowych materiałów prowadzącego, rozszerzony egzamin teoretyczny oraz pełna indywidualna obrona CV.

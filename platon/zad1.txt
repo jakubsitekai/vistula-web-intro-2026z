@@ -11,6 +11,6 @@ Wymagania:
 4. Zadanie 1 musi wyświetlać treść bez korzystania z CSS i JavaScript.
 
 Sposób oddania:
-W odpowiednim zadaniu na platformie Platon wklej link do swojego publicznego repozytorium GitHub zawierającego rozwiązanie w katalogu zad1.
-Możesz używać jednego repozytorium do wszystkich czterech zadań, umieszczając rozwiązania w osobnych katalogach zad1, zad2, zad3 i zad4.
+W odpowiednim zadaniu na platformie Platon wklej link do swojego publicznego repozytorium GitHub zawierającego rozwiązanie zadania 1.
+Każde zadanie umieść w osobnym publicznym repozytorium GitHub. Dla zadania 1 przykładowa nazwa repozytorium to cv-html; pliki rozwiązania umieść w katalogu głównym.
 Nie trzeba przesyłać kodu jako załącznika ani publikować strony przez GitHub Pages. Wymagany jest link do repozytorium.
