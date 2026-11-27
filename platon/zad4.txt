@@ -13,6 +13,6 @@ Wymagania:
 6. Sprawdź działanie przez serwer HTTP (np. lokalny serwer developerski); samo otwarcie index.html jako file:// może blokować fetch.
 
 Sposób oddania:
-W odpowiednim zadaniu na platformie Platon wklej link do swojego publicznego repozytorium GitHub zawierającego rozwiązanie zadania 4.
-Każde zadanie umieść w osobnym publicznym repozytorium GitHub. Dla zadania 4 przykładowa nazwa repozytorium to cv-json; pliki rozwiązania umieść w katalogu głównym.
+W odpowiednim zadaniu na platformie Platon wklej link do swojego publicznego repozytorium GitHub zawierającego rozwiązanie w katalogu zad4.
+Możesz używać jednego publicznego repozytorium do wszystkich czterech zadań, umieszczając rozwiązania w osobnych katalogach zad1, zad2, zad3 i zad4. W Platonie wklej link do katalogu zad4 na GitHubie albo do całego repozytorium.
 Nie trzeba przesyłać kodu jako załącznika ani publikować strony przez GitHub Pages. Wymagany jest link do repozytorium.

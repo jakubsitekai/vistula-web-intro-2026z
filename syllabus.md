@@ -32,7 +32,7 @@
 6. L6 (3 h): prezentacje indywidualne, konsultacje i zakończenie oceniania.
 
 ## Warunki zaliczenia
-**3,0:** zadania CV 1–4 w czterech osobnych publicznych repozytoriach GitHub; w każdym zadaniu na Platonie odpowiedni link do repozytorium. Publikacja na GitHub Pages i indywidualna obrona nie są wymagane. AI dopuszczalne.
+**3,0:** zadania CV 1–4 w publicznym repozytorium GitHub, w katalogach `zad1`–`zad4` (lub w osobnych repozytoriach). W każdym zadaniu w Platonie można przesłać link do katalogu albo całego repozytorium. GitHub Pages i indywidualna obrona nie są wymagane. AI dopuszczalne.
 **4,0:** trzy ścieżki: **A — Coursera:** ukończony zaakceptowany kurs i certyfikat lub screenshoty ukończenia zamieszczone na własnym GitHubie; **wystarcza to do uzyskania 4,0 bez egzaminu, obrony i obowiązku CV 1–4**. **B:** CV 1–4, rozszerzenie o formularz, walidację i localStorage oraz indywidualna obrona. **C:** CV 1–4, materiały W1–W4, szerszy egzamin teoretyczny i obrona. W ścieżkach B/C liczą się rzeczywiste umiejętności.
 **5,0:** CV 1–4, zaliczenie jednej ze ścieżek na 4,0 (Coursera A bez obrony albo B/C z weryfikacją) oraz aplikacja Biblioteka autorzy–książki z bazą danych i REST API (preferowane GitHub Pages + Supabase). Wymagana jest pełna indywidualna obrona Biblioteki.
 **3,5 / 4,5:** możliwe jako oceny pośrednie zależnie od stopnia realizacji wymagań i wykazanych umiejętności.
@@ -42,7 +42,7 @@ Nie trzeba kupować certyfikatu — screenshoty potwierdzające ukończenie kurs
 Rekomendowany login zgodny z Team Project: `vistula-team-project-123456` albo `vistula-team-project-123456-abc`, gdzie `123456` to przykładowy numer indeksu. To samo konto może służyć do obu przedmiotów. Nazwisko nie jest wymagane. Jeśli student nie chce ujawniać numeru indeksu publicznie, wiąże swoje istniejące konto z tożsamością uczelnianą prywatnie. Numer indeksu to potencjalna dana osobowa, nie metoda uwierzytelnienia.
 
 ## Termin i elastyczność
-Zadania CV oddawane są do Platonu w czterech osobnych repozytoriach, w terminach: 29.11, 13.12, 20.12.2026 oraz 24.01.2027, zawsze do 23:59. Laboratoria można realizować asynchronicznie bez logowania do Teams. Wykład jest dobrowolny i rekomendowany osobom z pytaniami technicznymi i organizacyjnymi. Po zaakceptowaniu wszystkich czterech zadań ocena 3,0 z laboratorium i wykładu może być wpisana do USOS przed końcem semestru; uczestnictwo w kolejnych laboratoriach nie jest potrzebne.
+Zadania CV oddawane są do Platona za pomocą linków do katalogów `zad1`–`zad4` w repozytorium GitHub albo linków do całego repozytorium. Terminy: 29.11, 13.12, 20.12.2026 i 24.01.2027, godz. 23:59. W weekend 28–29.11 prowadzący jest dostępny online na laboratoriach, lecz ze względu na możliwe problemy z łącznością obecność studentów nie jest wymagana. Wykład jest dobrowolny i polecany do pytań i konsultacji. Po zaakceptowaniu czterech zadań ocena 3,0 z laboratorium i wykładu może zostać wpisana do USOS przed końcem semestru.
 
 ## Ocenianie praktyczne
 W ścieżce CV sprawdzana jest kompletność i poprawność działania. Na 4,0 Coursera sprawdzane jest ukończenie zaakceptowanego kursu na podstawie certyfikatu lub screenshotów na GitHubie, bez dodatkowego egzaminu. W ścieżkach 4,0 B/C i na 5,0 sprawdza się wiedzę, kod i modyfikacje podczas obrony. Auth i RLS w Supabase są opcjonalne; nie publikuj kluczy secret/service_role. AI jest dozwolone.

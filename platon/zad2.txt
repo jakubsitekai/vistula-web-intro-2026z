@@ -12,6 +12,6 @@ Wymagania:
 5. Zachowaj sensowny kontrast i semantyczną strukturę HTML.
 
 Sposób oddania:
-W odpowiednim zadaniu na platformie Platon wklej link do swojego publicznego repozytorium GitHub zawierającego rozwiązanie zadania 2.
-Każde zadanie umieść w osobnym publicznym repozytorium GitHub. Dla zadania 2 przykładowa nazwa repozytorium to cv-css; pliki rozwiązania umieść w katalogu głównym.
+W odpowiednim zadaniu na platformie Platon wklej link do swojego publicznego repozytorium GitHub zawierającego rozwiązanie w katalogu zad2.
+Możesz używać jednego publicznego repozytorium do wszystkich czterech zadań, umieszczając rozwiązania w osobnych katalogach zad1, zad2, zad3 i zad4. W Platonie wklej link do katalogu zad2 na GitHubie albo do całego repozytorium.
 Nie trzeba przesyłać kodu jako załącznika ani publikować strony przez GitHub Pages. Wymagany jest link do repozytorium.

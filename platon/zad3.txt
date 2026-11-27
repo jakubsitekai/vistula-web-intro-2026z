@@ -12,6 +12,6 @@ Wymagania:
 5. Sprawdź, czy w konsoli przeglądarki nie pojawiają się błędy.
 
 Sposób oddania:
-W odpowiednim zadaniu na platformie Platon wklej link do swojego publicznego repozytorium GitHub zawierającego rozwiązanie zadania 3.
-Każde zadanie umieść w osobnym publicznym repozytorium GitHub. Dla zadania 3 przykładowa nazwa repozytorium to cv-js; pliki rozwiązania umieść w katalogu głównym.
+W odpowiednim zadaniu na platformie Platon wklej link do swojego publicznego repozytorium GitHub zawierającego rozwiązanie w katalogu zad3.
+Możesz używać jednego publicznego repozytorium do wszystkich czterech zadań, umieszczając rozwiązania w osobnych katalogach zad1, zad2, zad3 i zad4. W Platonie wklej link do katalogu zad3 na GitHubie albo do całego repozytorium.
 Nie trzeba przesyłać kodu jako załącznika ani publikować strony przez GitHub Pages. Wymagany jest link do repozytorium.
