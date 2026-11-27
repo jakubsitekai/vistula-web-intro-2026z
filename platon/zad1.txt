@@ -1,0 +1,16 @@
+Zadanie 1 — CV w HTML5
+
+Cel: wykonanie kolejnego etapu projektu CV w technologiach internetowych.
+
+Wymagane pliki: zad1/index.html
+
+Wymagania:
+1. Utwórz poprawny dokument HTML5 zawierający podstawowe informacje o fikcyjnej lub rzeczywistej osobie.
+2. Dodaj nagłówek h1, krótki opis oraz co najmniej trzy sekcje: np. wykształcenie, doświadczenie i umiejętności.
+3. Wykorzystaj znaczniki semantyczne (np. main, section, header), nagłówki, listę ul/ol i co najmniej jeden link a.
+4. Zadanie 1 musi wyświetlać treść bez korzystania z CSS i JavaScript.
+
+Sposób oddania:
+W odpowiednim zadaniu na platformie Platon wklej link do swojego publicznego repozytorium GitHub zawierającego rozwiązanie w katalogu zad1.
+Możesz używać jednego repozytorium do wszystkich czterech zadań, umieszczając rozwiązania w osobnych katalogach zad1, zad2, zad3 i zad4.
+Nie trzeba przesyłać kodu jako załącznika ani publikować strony przez GitHub Pages. Wymagany jest link do repozytorium.

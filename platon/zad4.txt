@@ -1,0 +1,18 @@
+Zadanie 4 — Dynamiczne CV — JSON, fetch i DOM
+
+Cel: wykonanie kolejnego etapu projektu CV w technologiach internetowych.
+
+Wymagane pliki: zad4/index.html, zad4/style.css, zad4/script.js oraz zad4/cv.json
+
+Wymagania:
+1. Rozwiń CV w osobnym katalogu zad4, zachowując czytelny wygląd.
+2. Umieść dane co najmniej trzech sekcji CV w pliku cv.json zamiast wpisywać je na stałe w HTML.
+3. W pliku script.js pobierz cv.json przez fetch('./cv.json') i na podstawie otrzymanych danych utwórz elementy DOM, np. przez createElement i textContent.
+4. Zmiana zawartości cv.json powinna zmieniać treść strony bez ręcznej edycji HTML.
+5. Pokaż użytkownikowi komunikat ładowania i komunikat o błędzie pobierania lub parsowania danych.
+6. Sprawdź działanie przez serwer HTTP (np. lokalny serwer developerski); samo otwarcie index.html jako file:// może blokować fetch.
+
+Sposób oddania:
+W odpowiednim zadaniu na platformie Platon wklej link do swojego publicznego repozytorium GitHub zawierającego rozwiązanie w katalogu zad4.
+Możesz używać jednego repozytorium do wszystkich czterech zadań, umieszczając rozwiązania w osobnych katalogach zad1, zad2, zad3 i zad4.
+Nie trzeba przesyłać kodu jako załącznika ani publikować strony przez GitHub Pages. Wymagany jest link do repozytorium.

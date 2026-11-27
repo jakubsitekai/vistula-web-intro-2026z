@@ -1,0 +1,17 @@
+Zadanie 2 — Stylowanie CV — CSS i responsywność
+
+Cel: wykonanie kolejnego etapu projektu CV w technologiach internetowych.
+
+Wymagane pliki: zad2/index.html oraz zad2/style.css
+
+Wymagania:
+1. Rozwiń CV z zadania 1 w osobnym katalogu zad2.
+2. Dołącz zewnętrzny plik style.css i nadaj stronie czytelny wygląd (typografia, kolory, odstępy, sekcje).
+3. Zastosuj Flexbox albo CSS Grid do układu elementów.
+4. Zadbaj o responsywność — CV powinno być czytelne na telefonie i komputerze, bez poziomego przewijania.
+5. Zachowaj sensowny kontrast i semantyczną strukturę HTML.
+
+Sposób oddania:
+W odpowiednim zadaniu na platformie Platon wklej link do swojego publicznego repozytorium GitHub zawierającego rozwiązanie w katalogu zad2.
+Możesz używać jednego repozytorium do wszystkich czterech zadań, umieszczając rozwiązania w osobnych katalogach zad1, zad2, zad3 i zad4.
+Nie trzeba przesyłać kodu jako załącznika ani publikować strony przez GitHub Pages. Wymagany jest link do repozytorium.
